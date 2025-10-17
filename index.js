@@ -39,7 +39,7 @@ client.on(Events.InteractionCreate, async (interaction) => {
 
     const attachment = new AttachmentBuilder(result.image_url);
     await interaction.editReply({
-      content: `🏅 **<@${user.id}>** has earned *Community Helper of The Month*!`,
+      content: `🏅 **<@${user.id}>** has earned *Top Contributor of The Month*!`,
       files: [attachment],
     });
   } catch (err) {
